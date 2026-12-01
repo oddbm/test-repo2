@@ -11,9 +11,11 @@ num2 = int(second)
 #calculate the sum
 result = num1 + num2
 sub_result = num1 - num2
+mul_result = num1 * num2
 
 #print the result 
 print("Sum:", result)
 print("Difference:", sub_result)
+print("Product:", mul_result)
 
 
